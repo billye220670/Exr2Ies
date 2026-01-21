@@ -1,0 +1,84 @@
+.conversion-status {
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.status-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e2e8f0;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.success-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #48bb78;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.error-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #f56565;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.error-details {
+  flex: 1;
+}
+
+.status-message {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 0;
+}
+
+.error-message {
+  font-size: 14px;
+  color: #e53e3e;
+  margin: 8px 0 0 0;
+  line-height: 1.5;
+}
+
+.conversion-status.error {
+  background-color: #fff5f5;
+  border: 1px solid #feb2b2;
+}
+
+.conversion-status.success {
+  background-color: #f0fff4;
+  border: 1px solid #9ae6b4;
+}

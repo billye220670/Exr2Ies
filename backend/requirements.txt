@@ -1,0 +1,6 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+numpy==1.26.3
+Werkzeug==3.0.1
+OpenEXR>=3.4.4
+pillow>=10.0.0

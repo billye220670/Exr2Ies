@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(python -m venv:*)",
+      "Bash(venvScriptspython.exe -m pip install --upgrade pip)",
+      "Bash(venvScriptspython.exe -m pip install -r requirements.txt)",
+      "Bash(venv/Scripts/python.exe -m pip install --upgrade pip)",
+      "Bash(venv/Scripts/python.exe -m pip install:*)",
+      "Bash(venv/Scripts/python.exe:*)",
+      "Bash(venv/Scripts/pip install:*)"
+    ]
+  }
+}
